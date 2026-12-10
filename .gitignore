@@ -3,3 +3,4 @@ public/
 coverage/
 .bin/
 .lighthouseci/
+.lookbook/

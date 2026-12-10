@@ -12,6 +12,7 @@ ignored_content = ["*.test.js"]
 
 [markdown]
 github_alerts = true
+bottom_footnotes = true
 smart_punctuation = true
 
 [markdown.highlighting]
