@@ -2,6 +2,8 @@
 title = "LLMs Have an NPath Problem"
 description = "I can’t stop being amazed by both how smart and equally stupid LLMs are."
 date = 2026-12-10
+# Not public yet: four of its five figures are still frames. Remove this line to publish.
+draft = true
 
 [extra]
 cover = "cover.svg"

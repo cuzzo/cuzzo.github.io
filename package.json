@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "zola": "tools/zola.sh",
-    "dev": "tools/zola.sh serve",
+    "dev": "tools/zola.sh serve --drafts",
     "build": "tools/zola.sh build",
     "fonts": "node tools/fonts.mjs",
     "lint:js": "eslint .",
@@ -12,10 +12,10 @@
     "lint:html": "html-validate \"public/**/*.html\"",
     "lint": "npm run lint:js && npm run lint:css",
     "test": "c8 node --test \"content/**/*.test.js\"",
-    "links": "tools/zola.sh check",
+    "links": "tools/zola.sh check --drafts",
     "perf": "npm run build:local && lhci autorun",
-    "check": "npm run lint && npm test && npm run links && npm run build && npm run lint:html",
-    "build:local": "tools/zola.sh build --base-url http://127.0.0.1:8123"
+    "check": "npm run lint && npm test && npm run links && npm run build:local && npm run lint:html && npm run build",
+    "build:local": "tools/zola.sh build --drafts --base-url http://127.0.0.1:8123"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

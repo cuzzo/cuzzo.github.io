@@ -1,5 +1,4 @@
-# Placeholder URL until the GitHub repo is chosen.
-base_url = "https://cuzzo.github.io/devblog"
+base_url = "https://cuzzo.github.io"
 title = "cuzzo · notes"
 description = "Development notes, with things you can poke."
 default_language = "en"

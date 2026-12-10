@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://lookbook.invalid'
 site, dist = ROOT / '.lookbook/site', ROOT / '.lookbook/dist'
-subprocess.run([str(ROOT / 'tools/zola.sh'), 'build', '--base-url', BASE, '--output-dir', str(site), '--force'], cwd=ROOT, check=True)
+subprocess.run([str(ROOT / 'tools/zola.sh'), 'build', '--drafts', '--base-url', BASE, '--output-dir', str(site), '--force'], cwd=ROOT, check=True)
 shutil.rmtree(dist, ignore_errors=True)
 dist.mkdir(parents=True)
 

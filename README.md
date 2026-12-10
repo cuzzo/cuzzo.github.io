@@ -9,11 +9,15 @@ The rules for writing and building an article are the site's own **Style guide**
 ```sh
 npm install          # lint, test and audit tools; the site itself needs none of them
 npm run dev          # http://127.0.0.1:1111, rebuilds on save
-npm run check        # every gate: lint, tests with coverage, links, build, HTML validation
+npm run check        # every gate: lint, tests with coverage, links, build, HTML validation (drafts included)
 npm run perf         # Lighthouse on the built pages (needs Chrome)
 ```
 
 Zola is one binary. CI installs it; locally either put `zola` 0.23.6 on your PATH or unpack the release into `.bin/` (`tools/zola.sh` looks there first).
+
+## Drafts
+
+An article with `draft = true` in its front matter is built by `npm run dev`, checked by every gate and audited by Lighthouse, but left out of the published site. Remove the line to publish it.
 
 ## Layout
 

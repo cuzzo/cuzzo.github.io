@@ -2,6 +2,12 @@
 {% block main %}
 {% set articles = get_section(path="articles/_index.md") %}
 <div class="page">
+{% if articles.pages | length == 0 %}
+ <p class="eyebrow">Soon</p>
+ <h1>{{ config.title }}</h1>
+ <p class="dek">{{ config.description }}</p>
+ <p>The first articles are being moved here. The <a href="{{ get_url(path='@/styleguide/index.md') }}">style guide</a> shows how they will look.</p>
+{% endif %}
 {% for page in articles.pages %}{% if loop.first %}
  <article class="lead-item">
   <p class="eyebrow">Latest · <time datetime="{{ page.date }}">{{ page.date | date(format="%e %B %Y") }}</time> · {% set words = page.content | striptags | wordcount %}{{ (words / 230) | round(method='ceil') | int }} min</p>
@@ -14,6 +20,6 @@
 {% endif %}
   <li><time datetime="{{ page.date }}">{{ page.date | date(format="%Y · %b %d") }}</time><a href="{{ page.permalink }}">{{ page.title }}</a><span>{{ page.description }}</span></li>
 {% endfor %}
- </ol>
+{% if articles.pages | length > 0 %} </ol>{% endif %}
 </div>
 {% endblock %}

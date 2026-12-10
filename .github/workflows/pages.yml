@@ -3,7 +3,7 @@ name: Pages
 # One-time setup: Settings -> Pages -> Source: "GitHub Actions".
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -24,9 +24,10 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - uses: taiki-e/install-action@v2
-        with:
-          tool: zola@0.23.6
+      - name: Install Zola
+        run: |
+          curl -sSL https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-x86_64-unknown-linux-gnu.tar.gz | tar -xz -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
       - run: npm ci
       - run: npm run check
       - uses: actions/upload-pages-artifact@v3
