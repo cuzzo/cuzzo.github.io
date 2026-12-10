@@ -2,7 +2,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['public/', 'coverage/', 'node_modules/', '.lighthouseci/'] },
+  { ignores: ['public/', 'coverage/', 'node_modules/', '.lighthouseci/', '.lookbook/'] },
   js.configs.recommended,
   {
     rules: {
