@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-label="One path through four guard clauses beside sixteen paths through four independent ifs">
+<style>
+.bg{fill:#FAF8F4}.ink{stroke:#14181F}.soft{stroke:#CFC9BC}.hot{stroke:#9E2B1C}.t{font:600 15px ui-monospace,Menlo,Consolas,monospace;fill:#434B57}.dot{fill:#14181F}.hd{fill:#9E2B1C}
+@media (prefers-color-scheme:dark){.bg{fill:#1B1E24}.ink{stroke:#ECE8E1}.soft{stroke:#3A414B}.hot{stroke:#E8806F}.t{fill:#B6BDC7}.dot{fill:#ECE8E1}.hd{fill:#E8806F}}
+</style>
+<rect class="bg" width="960" height="320"/>
+<g fill="none" stroke-width="2" stroke-linecap="round">
+<path class="ink" d="M60 160H400"/>
+<path class="soft" d="M120 160v60M200 160v60M280 160v60M360 160v60"/>
+<path class="hot" d="M560 160C620 160 620 100 680 100S740 70 800 70 860 55 900 55M680 100C740 100 740 130 800 130S860 115 900 115M800 70C840 70 860 85 900 85M800 130C840 130 860 145 900 145M560 160C620 160 620 220 680 220S740 190 800 190 860 175 900 175M680 220C740 220 740 250 800 250S860 235 900 235M800 190C840 190 860 205 900 205M800 250C840 250 860 265 900 265"/>
+</g>
+<g class="dot"><circle cx="60" cy="160" r="5"/><circle cx="400" cy="160" r="5"/><circle cx="120" cy="220" r="4"/><circle cx="200" cy="220" r="4"/><circle cx="280" cy="220" r="4"/><circle cx="360" cy="220" r="4"/><circle cx="560" cy="160" r="5"/></g>
+<g class="hd"><circle cx="900" cy="55" r="4"/><circle cx="900" cy="85" r="4"/><circle cx="900" cy="115" r="4"/><circle cx="900" cy="145" r="4"/><circle cx="900" cy="175" r="4"/><circle cx="900" cy="205" r="4"/><circle cx="900" cy="235" r="4"/><circle cx="900" cy="265" r="4"/></g>
+<text class="t" x="60" y="64">four guards · 5 paths</text><text class="t" x="560" y="300">four independent ifs · 16 paths</text>
+</svg>

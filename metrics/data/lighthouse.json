@@ -1,0 +1,30 @@
+{
+ "generatedBy": "npm run perf && python3 metrics/src/lighthouse_summary.py",
+ "preset": "desktop",
+ "pages": {
+  "/": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "cls": 0,
+   "bytes": 99550
+  },
+  "/articles/npath/": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "cls": 0.0,
+   "bytes": 194886
+  },
+  "/styleguide/": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "cls": 0,
+   "bytes": 138038
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "color-no-hex": true,
+    "color-named": "never",
+    "declaration-no-important": true,
+    "selector-class-pattern": null,
+    "custom-property-empty-line-before": null,
+    "declaration-empty-line-before": null,
+    "font-family-name-quotes": null,
+    "value-keyword-case": null,
+    "no-descending-specificity": null
+  },
+  "overrides": [
+    {
+      "files": [
+        "content/**/*.css"
+      ],
+      "rules": {
+        "declaration-property-value-allowed-list": [
+          {
+            "padding": [
+              "/^(0|\\S+ 0( \\S+( 0)?)?)$/"
+            ],
+            "/^padding-(inline|left|right)/": [
+              "0"
+            ],
+            "/^margin-(inline|left|right)/": [
+              "0",
+              "auto",
+              "/^-?\\d/"
+            ],
+            "border-radius": [
+              "/^[0-6]px$/",
+              "50%",
+              "0"
+            ]
+          },
+          {
+            "severity": "warning",
+            "message": "An article adds no horizontal padding and no rounded cards: use a band (see the style guide)"
+          }
+        ]
+      }
+    }
+  ]
+}

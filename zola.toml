@@ -1,0 +1,23 @@
+# Placeholder URL until the GitHub repo is chosen.
+base_url = "https://cuzzo.github.io/devblog"
+title = "cuzzo · notes"
+description = "Development notes, with things you can poke."
+default_language = "en"
+compile_sass = false
+build_search_index = false
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+# Widget tests live beside the widget and are not published.
+ignored_content = ["*.test.js"]
+
+[markdown]
+github_alerts = true
+smart_punctuation = true
+
+[markdown.highlighting]
+style = "class"
+light_theme = "github-light-high-contrast"
+dark_theme = "github-dark"
+
+[extra]
+author = "Cuzzo"

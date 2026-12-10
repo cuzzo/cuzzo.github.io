@@ -1,0 +1,93 @@
+{
+ "generatedBy": "node metrics/src/reference_sites.mjs",
+ "measured": "2026-12-10",
+ "sites": {
+  "gwern": {
+   "url": "https://gwern.net/blog/2026/llm-timetravel",
+   "desktop": {
+    "bodyFont": "Source Serif 4",
+    "bodySizePx": 20,
+    "lineHeightPx": 32,
+    "columnPx": 895,
+    "gutterPx": 273,
+    "headingFont": "Source Serif 4",
+    "headingSizePx": 50,
+    "widestMediaPx": 380,
+    "commonMediaPx": 380,
+    "canvases": 0,
+    "sidewaysScroll": false
+   },
+   "phone": {
+    "bodyFont": "Source Serif 4",
+    "bodySizePx": 18,
+    "lineHeightPx": 27.9,
+    "columnPx": 358,
+    "gutterPx": 16,
+    "headingFont": "Source Serif 4",
+    "headingSizePx": 36,
+    "widestMediaPx": null,
+    "commonMediaPx": null,
+    "canvases": 0,
+    "sidewaysScroll": false
+   }
+  },
+  "ciechanowski": {
+   "url": "https://ciechanow.ski/mechanical-watch/",
+   "desktop": {
+    "bodyFont": "IBM Plex Sans",
+    "bodySizePx": 19.2,
+    "lineHeightPx": 30.7,
+    "columnPx": 704,
+    "gutterPx": 368,
+    "headingFont": "Inter",
+    "headingSizePx": 38.4,
+    "widestMediaPx": 520,
+    "commonMediaPx": 450,
+    "canvases": 93,
+    "sidewaysScroll": false
+   },
+   "phone": {
+    "bodyFont": "IBM Plex Sans",
+    "bodySizePx": 19.2,
+    "lineHeightPx": 30.7,
+    "columnPx": 352,
+    "gutterPx": 19,
+    "headingFont": "Inter",
+    "headingSizePx": 38.4,
+    "widestMediaPx": 352,
+    "commonMediaPx": 352,
+    "canvases": 93,
+    "sidewaysScroll": false
+   }
+  },
+  "ableton": {
+   "url": "https://learningsynths.ableton.com/en/making-changes/amplitude",
+   "desktop": {
+    "bodyFont": null,
+    "bodySizePx": null,
+    "lineHeightPx": null,
+    "columnPx": null,
+    "gutterPx": null,
+    "headingFont": null,
+    "headingSizePx": null,
+    "widestMediaPx": null,
+    "commonMediaPx": null,
+    "canvases": 0,
+    "sidewaysScroll": false
+   },
+   "phone": {
+    "bodyFont": null,
+    "bodySizePx": null,
+    "lineHeightPx": null,
+    "columnPx": null,
+    "gutterPx": null,
+    "headingFont": null,
+    "headingSizePx": null,
+    "widestMediaPx": null,
+    "commonMediaPx": null,
+    "canvases": 0,
+    "sidewaysScroll": false
+   }
+  }
+ }
+}

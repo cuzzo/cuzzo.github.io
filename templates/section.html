@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ section.title }} · {{ config.title }}{% endblock %}
+{% block main %}
+<div class="page">
+ <h1>{{ section.title }}</h1>
+ <ol class="index">
+{% for page in section.pages %}
+  <li><time datetime="{{ page.date }}">{{ page.date | date(format="%Y · %b %d") }}</time><a href="{{ page.permalink }}">{{ page.title }}</a><span>{{ page.description }}</span></li>
+{% endfor %}
+ </ol>
+</div>
+{% endblock %}

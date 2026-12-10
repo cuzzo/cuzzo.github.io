@@ -1,0 +1,55 @@
+/* Fig. 3: the three terms as one bar. Widths come from the widget. */
+.bb-bar {
+  display: flex;
+  height: 30px;
+  background: var(--surface-2);
+  border-block: 1px solid var(--rule);
+}
+
+.bb-bar i {
+  display: block;
+  min-width: 0;
+  background: color-mix(in srgb, var(--c) 34%, var(--surface));
+  border-right: 2px solid var(--c);
+  transition: width 0.2s;
+}
+
+.bb-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  margin: 6px 0 0;
+  font: 12px/1.6 var(--mono);
+  color: var(--ink-soft);
+}
+
+.bb-key b {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.bb-key i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  background: var(--c);
+}
+
+.bb-n {
+  --c: var(--gold);
+}
+
+.bb-k {
+  --c: var(--plum);
+}
+
+.bb-d {
+  --c: var(--teal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bb-bar i {
+    transition: none;
+  }
+}

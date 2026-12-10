@@ -1,0 +1,8 @@
+{
+  "all": true,
+  "include": ["content/**/*.js", "static/js/**/*.js"],
+  "exclude": ["**/*.test.js"],
+  "reporter": ["text", "html"],
+  "check-coverage": true,
+  "lines": 95
+}

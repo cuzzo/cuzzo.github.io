@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{% block title %}{{ config.title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ config.description }}{% endblock %}">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="{{ get_url(path='fonts/ibm-plex-serif-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ get_url(path='css/site.css', cachebust=true) }}">
+<link rel="stylesheet" href="{{ get_url(path='giallo-light.css') }}">
+<link rel="stylesheet" href="{{ get_url(path='giallo-dark.css') }}" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{{ get_url(path='atom.xml') }}">
+<link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
+{% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+ <a class="mark" href="{{ get_url(path='/') }}">cuzzo<i>·</i>notes</a>
+ <nav aria-label="Site"><a href="{{ get_url(path='@/articles/_index.md') }}">Articles</a><a href="{{ get_url(path='@/styleguide/index.md') }}">Style guide</a><a href="{{ get_url(path='atom.xml') }}">Feed</a></nav>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="site"><p>{{ config.extra.author }} · <a href="{{ get_url(path='atom.xml') }}">Atom feed</a></p></footer>
+</body>
+</html>

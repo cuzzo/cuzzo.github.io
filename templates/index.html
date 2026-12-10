@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block main %}
+{% set articles = get_section(path="articles/_index.md") %}
+<div class="page">
+{% for page in articles.pages %}{% if loop.first %}
+ <article class="lead-item">
+  <p class="eyebrow">Latest · <time datetime="{{ page.date }}">{{ page.date | date(format="%e %B %Y") }}</time> · {% set words = page.content | striptags | wordcount %}{{ (words / 230) | round(method='ceil') | int }} min</p>
+  <h1><a href="{{ page.permalink }}">{{ page.title }}</a></h1>
+  <p class="dek">{{ page.description }}</p>
+  {% if page.extra.cover %}<a class="cover" href="{{ page.permalink }}" tabindex="-1" aria-hidden="true"><img src="{{ page.permalink }}{{ page.extra.cover }}" alt="" width="960" height="320"></a>{% endif %}
+ </article>
+ <h2 class="label">All articles</h2>
+ <ol class="index">
+{% endif %}
+  <li><time datetime="{{ page.date }}">{{ page.date | date(format="%Y · %b %d") }}</time><a href="{{ page.permalink }}">{{ page.title }}</a><span>{{ page.description }}</span></li>
+{% endfor %}
+ </ol>
+</div>
+{% endblock %}

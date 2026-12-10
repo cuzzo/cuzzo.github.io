@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Not found · {{ config.title }}{% endblock %}
+{% block main %}
+<div class="page">
+ <p class="eyebrow">404</p>
+ <h1>Nothing here</h1>
+ <p>That page does not exist. The <a href="{{ get_url(path='/') }}">front page</a> lists everything that does.</p>
+</div>
+{% endblock %}
